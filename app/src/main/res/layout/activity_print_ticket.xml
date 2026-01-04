@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:background="@color/white">
+
+            <!-- Page Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cetak Tiket"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/red_primary"
+                android:gravity="center"
+                android:layout_marginBottom="24dp" />
+
+            <!-- Form Section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="16dp">
+
+                <EditText
+                    android:id="@+id/etNoTiket"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Masukkan No. Tiket"
+                    android:textColor="#000000"
+                    android:textColorHint="#757575"
+                    android:inputType="text"
+                    android:padding="16dp"
+                    android:background="@drawable/input_field_background"
+                    android:layout_marginBottom="12dp"
+                    android:minHeight="56dp"
+                    android:gravity="center_vertical" />
+
+                <Button
+                    android:id="@+id/btnLoad"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Load Tiket"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:minHeight="56dp"
+                    android:layout_marginBottom="16dp" />
+            </LinearLayout>
+
+            <!-- Ticket Info -->
+            <TextView
+                android:id="@+id/tvTicketInfo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="14sp"
+                android:textColor="@color/red_primary"
+                android:padding="16dp"
+                android:background="@color/gray_light"
+                android:layout_marginBottom="16dp"
+                android:visibility="gone" />
+
+            <!-- WebView for Print Preview -->
+            <WebView
+                android:id="@+id/webView"
+                android:layout_width="match_parent"
+                android:layout_height="400dp"
+                android:visibility="gone"
+                android:background="#FFFFFF" />
+
+            <!-- Print Button -->
+            <Button
+                android:id="@+id/btnCetak"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cetak Tiket"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:minHeight="56dp"
+                android:layout_marginTop="16dp"
+                android:enabled="false" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>
+

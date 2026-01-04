@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+    Placeholder for travel header image.
+    Replace this with your actual travel image (PNG/JPG) in the drawable folder.
+    Name the file: header_travel.png or header_travel.jpg
+    Then update the ImageView src in layout files to use @drawable/header_travel
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#9C27B0" />
+</shape>
+
